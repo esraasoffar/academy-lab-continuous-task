@@ -1,0 +1,19 @@
+<odoo>
+    <menuitem id="academy_menu" 
+              name="Academy"/>
+    <!-- courses -->
+    <menuitem id="academy_courses" 
+        name="Courses" 
+        parent="academy_menu"/>
+    
+    <!-- enrollments -->
+    <menuitem id="academy_enrollments" 
+              name="Enrollments" 
+              parent="academy_menu"/>
+   
+    <menuitem id="academy_configs" 
+              name="Configurations" 
+              parent="academy_menu"
+              groups="academy_lab.group_manager"/>
+
+</odoo>
